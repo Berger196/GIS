@@ -9,7 +9,7 @@ Die Werte werden jeweils einer gesamten Fläche zugeordnet. Innerhalb eines Plan
 
 Grundlage der Karte sind die Daten des Monitorings Soziale Stadtentwicklung Berlin 2025 der Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen. Die Planungsräume wurden nach ihrer Statusklasse in vier Kategorien eingeteilt. Die insgesamt 535 Planungsräume verteilen sich auf 86 mit hohem, 356 mit mittlerem, 43 mit niedrigem und 50 mit sehr niedrigem Status.
 
-# EP 02
+# EP 01
 ## Beispiel 2 Choroplethenkarten
 Lebensweltlich orientierte Räume
 
@@ -21,3 +21,8 @@ Jenks (Natural Breaks): Verteilt Klassen auf natürliche Gruppierungen innerhalb
 ![Lebensweltlich orientierte Räume](https://github.com/Berger196/GIS/blob/main/Berlin_LOR_bev19.png?raw=true)
 
 Grundlage der Karte sind die Daten der Bevölkerungsstatistik des Amts für Statistik Berlin-Brandenburg (Stand: 01.01.2019) auf Ebene der Lebensweltlich orientierten Räume (LOR). Die Zusammenstellung vergleicht vier Karten mit einer einheitlichen fünf Kategorien zur Bevölkerungsverteilung in Berlin.
+
+# EP 02
+## Georeferenzierung & Digitalisierung
+
+![Passpunkte](https://github.com/Berger196/GIS/blob/main/Passpunkte.png?raw=true)

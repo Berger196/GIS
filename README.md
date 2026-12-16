@@ -26,7 +26,13 @@ Grundlage der Karte sind die Daten der Bevölkerungsstatistik des Amts für Stat
 ![Passpunkte](https://github.com/Berger196/GIS/blob/main/Passpunkte.png?raw=true)
 
 # EP 03
-## Standortanalyse
+## Beispiel 1 Standortanalyse
 Mögliche Standorte für ein Freiluftkino in Berlin
 
 ![Freiluftkino](https://github.com/Berger196/GIS/blob/main/Freillichtkinos_Berger.png?raw=true)
+
+# EP 03
+## Beispiel 2 Standortanalyse mit Geländemodell
+Mögliche Standorte für ein Freiluftkino in Berlin
+
+![Standortanalyse](https://github.com/Berger196/GIS/blob/main/Freiluftkinos_DGM_Berger.png?raw=true)

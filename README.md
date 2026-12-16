@@ -35,7 +35,13 @@ Als Ausgangsmaterial dient eine historische Karte von Berlin aus dem Jahr 1833 (
 ## Beispiel 1 Standortanalyse
 Mögliche Standorte für ein Freiluftkino in Berlin
 
+Standortanalysen mithilfe von Q-GIS ermöglichen es, verschiedene räumliche Kriterien miteinander zu kombinieren und geeignete Flächen für eine bestimmte Nutzung zu ermitteln. Durch die abgestimmten Standortfaktoren lassen sich potenzielle Standorte systematisch eingrenzen und können übersichtlich dargestellt werden.
+Zu berücksichtigen ist: Die Aussagekraft hängt von der Auswahl & Gewichtung der Faktoren ab. Werden Anforderungen zu streng festgelegt, könnten potenziell geeignete Flächen ausgeschlossen werden. Außerdem ist eine Fläche, die alle untersuchten Faktoren erfüllt, nicht automatisch für das Vorhaben geeignet oder verfügbar. Das müsste im Anschluss noch geprüft werden.
+
 ![Freiluftkino](https://github.com/Berger196/GIS/blob/main/Freillichtkinos_Berger.png?raw=true)
+
+Ziel der Analyse war es, potenziell geeignete Flächen für neue Freiluftkinos im Berliner Stadtgebiet zu ermitteln. Dafür wurden mehrere ausgewählte Standortfaktoren in QGIS miteinander kombiniert. Flächen, die diese Anforderungen erfüllen, wurden als potenzielle Standorte hervorgehoben, da eine abschließende Verfügbarkeit dieser Flächen nicht geprüft ist. 
+Als Datengrundlage dienten OpenStreetMap-Daten, Open Data Berlin und GeoBasis-DE. Die räumlichen Informationen bilden die Grundlage für die Standortanalyse in QGIS, bei der verschiedenenAbstandsvorgaben und Mindestflächengrößen berücksichtigt & kombiniert wurden.
 
 # EP 03
 ## Beispiel 2 Standortanalyse mit Geländemodell

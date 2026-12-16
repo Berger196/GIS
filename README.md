@@ -1,4 +1,4 @@
-# EP 1
+# EP 01
 ## Beispiel 1 Monitoring soziale Stadtentwicklung
  
 Diese Karte stellt statistische Werte flächenbezogen dar und macht räumliche Unterschiede auf einen Blick sichtbar. Die abgestufte Farbgebung ermöglicht das erkennen und Vergleichen von Gebieten mit ähnlichen Eigenschaften. Hier zeigt die Karte, wie unterschiedlich die soziale Situation innerhalb Berlins verteilt ist. 
@@ -18,12 +18,18 @@ Jenks (Natural Breaks): Verteilt Klassen auf natürliche Gruppierungen innerhalb
 
 ![Lebensweltlich orientierte Räume](https://github.com/Berger196/GIS/blob/main/Berlin_LOR_bev19.png?raw=true)
 
-Grundlage der Karte sind die Daten der Bevölkerungsstatistik des Amts für Statistik Berlin-Brandenburg (Stand: 01.01.2019) auf Ebene der Lebensweltlich orientierten Räume (LOR). Die Zusammenstellung vergleicht vier Karten mit einheitlichen fünf Kategorien zur Bevölkerungsverteilung in Berlin.
+Grundlage der Karte sind die Daten der Bevölkerungsstatistik des Amts für Statistik Berlin-Brandenburg (Stand: 01.01.2019) auf Ebene der Lebensweltlich orientierten Räume (LOR). Die Zusammenstellung vergleicht vier Karten mit einheitlichen fünf Kategorien zur Bevölkerungsverteilung in Berlin. 
 
 # EP 02
-## Georeferenzierung & Digitalisierung
+## Georeferenzierung & Digitalisierung über Passpunkte
+
+Die Georeferenzierung mithilfe von Passpunkten ermöglicht es, historische Kartenwerke in moderne Geoinformationssysteme einzupassen und räumlich auszuwerten. Es müssen unveränderliche Bezugspunkte (z.B. historische Kirchen) ausgewählt werden, um das historische Stadtbild direkt mit aktuellen Luft- und Satellitenbildern vergleichen zu können. Anschließend können historische Sachdaten strukturiert in Datenbanken erfasst & dargestellt werden.
+Diese Methode ist mit einem hohen manuellen Arbeitsaufwand verbunden. Die Einpassgenauigkeit ist Abhängig von der Anzahl und gleichmäßigen Verteilung der Passpunkte. Bei sehr alten Daten, wie in diesem Beispiel, können Kriegszerstörungen und städtebaulicher Fortschritt das eindeutige Finden historischer Punkte in der aktuellen Karte erschweren.
+Für das Datenbankchema wurden fünf ausgewählte Kirchen in Berlin digitalisiert und in der Attributtabelle mit ihren Eigenschaften erfasst.
 
 ![Passpunkte](https://github.com/Berger196/GIS/blob/main/Passpunkte.png?raw=true)
+
+Als Ausgangsmaterial dient eine historische Karte von Berlin aus dem Jahr 1833 (David Rumsey Historical Map Collection), sowie ein modernes Luftbild (Google Satellite) im Bereich von Berlin-Mitte. Als Unterstützung, zum besseren Auffinden von Passpunkten, wurde zusätzlich Google Labels verwendet. 
 
 # EP 03
 ## Beispiel 1 Standortanalyse

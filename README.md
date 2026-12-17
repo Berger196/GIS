@@ -4,6 +4,7 @@
 Diese Karte stellt statistische Werte flächenbezogen dar und macht räumliche Unterschiede auf einen Blick sichtbar. Die abgestufte Farbgebung ermöglicht das erkennen und Vergleichen von Gebieten mit ähnlichen Eigenschaften. Hier zeigt die Karte, wie unterschiedlich die soziale Situation innerhalb Berlins verteilt ist. 
 
 Die Werte werden jeweils einer gesamten Fläche zugeordnet. Innerhalb eines Planungsraums können sich die sozialen Verhältnisse unterscheiden. Kleinräumige Unterschiede werden dadurch nicht sichtbar. Auch die Größe der Flächen hat Einfluss auf die visuelle Wirkung, das bedeutet: Große Planungsräume nehmen mehr Platz ein als kleine, obwohl sie nicht zwangsläufig mehr Einwohner umfassen.
+
 ![Monitoring soziale Stadtentwicklung](https://github.com/Berger196/GIS/blob/main/Karte%202025_L.%20Berger.png?raw=true)
 
 Grundlage der Karte sind die Daten des Monitorings Soziale Stadtentwicklung Berlin 2025 der Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen. Die Planungsräume wurden nach ihrer Statusklasse in vier Kategorien eingeteilt. Die insgesamt 535 Planungsräume verteilen sich auf 86 mit hohem, 356 mit mittlerem, 43 mit niedrigem und 50 mit sehr niedrigem Status.
@@ -35,16 +36,20 @@ Als Ausgangsmaterial dient eine historische Karte von Berlin aus dem Jahr 1833 (
 ## Beispiel 1 Standortanalyse
 Mögliche Standorte für ein Freiluftkino in Berlin
 
-Standortanalysen mithilfe von Q-GIS ermöglichen es, verschiedene räumliche Kriterien miteinander zu kombinieren und geeignete Flächen für eine bestimmte Nutzung zu ermitteln. Durch die abgestimmten Standortfaktoren lassen sich potenzielle Standorte systematisch eingrenzen und können übersichtlich dargestellt werden.
+Standortanalysen mithilfe von Q-GIS ermöglichen es, verschiedene räumliche Kriterien miteinander zu kombinieren und geeignete Flächen für eine bestimmte Nutzung zu ermitteln. Durch das Verschneiden positiver Faktoren und negativer Zonen lässt sich das Suchfeld objektiv und nachvollziehbar eingrenzen.
 Zu berücksichtigen ist: Die Aussagekraft hängt von der Auswahl & Gewichtung der Faktoren ab. Werden Anforderungen zu streng festgelegt, könnten potenziell geeignete Flächen ausgeschlossen werden. Außerdem ist eine Fläche, die alle untersuchten Faktoren erfüllt, nicht automatisch für das Vorhaben geeignet oder verfügbar. Das müsste im Anschluss noch geprüft werden.
 
 ![Freiluftkino](https://github.com/Berger196/GIS/blob/main/Freillichtkinos_Berger.png?raw=true)
 
-Ziel der Analyse war es, potenziell geeignete Flächen für neue Freiluftkinos im Berliner Stadtgebiet zu ermitteln. Dafür wurden mehrere ausgewählte Standortfaktoren in QGIS miteinander kombiniert. Flächen, die diese Anforderungen erfüllen, wurden als potenzielle Standorte hervorgehoben, da eine abschließende Verfügbarkeit dieser Flächen nicht geprüft ist. 
-Als Datengrundlage dienten OpenStreetMap-Daten, Open Data Berlin und GeoBasis-DE. Die räumlichen Informationen bilden die Grundlage für die Standortanalyse in QGIS, bei der verschiedenenAbstandsvorgaben und Mindestflächengrößen berücksichtigt & kombiniert wurden.
+Ziel der Analyse war es, potenziell geeignete Flächen für ein Freiluftkino im Berliner Stadtgebiet zu ermitteln. Dafür wurden mehrere ausgewählte Standortfaktoren in QGIS miteinander kombiniert. Flächen, die diese Anforderungen erfüllen, wurden als potenzielle Standorte hervorgehoben, da eine abschließende Verfügbarkeit dieser Flächen nicht geprüft ist. 
+Als Datengrundlage dienten OpenStreetMap-Daten, Open Data Berlin und GeoBasis-DE. Die räumlichen Informationen bilden die Grundlage für die Standortanalyse in QGIS, bei der verschiedene Abstandsvorgaben und Mindestflächengrößen berücksichtigt & kombiniert wurden.
 
 # EP 03
 ## Beispiel 2 Standortanalyse mit Geländemodell
-Mögliche Standorte für ein Freiluftkino in Berlin
+Überarbeitung mögliche Standorte für ein Freiluftkino in Berlin
+
+Die Analyse aus dem ersten Beispiel ermöglicht eine schnelle, transparente Filtermethode auf Basis von Vektordaten, jedoch werden Geländeeigenschaften nicht berücksichtigt. Flächen, die alle Abstands- und Größenvorgaben erfüllen, könnten in der Realität wegen zu starker Hangneigung für ein Freiluftkino unbrauchbar sein. Die zusätzliche Auswertung des Geländemodells macht das Ergebnis deutlich genauer. Es werden steile Böschungen oder Hanglagen ausgeschlossen, um Fehlplanungen zu vermeiden.
 
 ![Standortanalyse](https://github.com/Berger196/GIS/blob/main/Freiluftkinos_DGM_Berger.png?raw=true)
+
+Ergebnis: die dargestellten potenziellen Flächen sind deutlich ausgedünnt. Berlin ist zum Großteil relativ eben, dennoch werden durch das Einbinden des Geländemodells einige Flächen herausgefiltert.
